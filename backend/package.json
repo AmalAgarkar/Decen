@@ -1,0 +1,14 @@
+{
+  "type": "module",
+  "scripts": {
+    "start": "node start.js",
+    "dev": "node start.js"
+  },
+  "dependencies": {
+    "@helia/unixfs": "^3.0.7",
+    "cors": "^2.8.6",
+    "express": "^4.22.2",
+    "helia": "^4.2.6",
+    "multer": "^1.4.5-lts.1"
+  }
+}
